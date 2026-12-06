@@ -1,7 +1,191 @@
-<html>
-
+<!DOCTYPE html>
+<html lang="en">
 <head>
-    <h1>csabesan.github.io</h1>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cheliyan Sabesan — Software Engineer</title>
+  <meta name="description" content="Cheliyan Sabesan — Computer Engineering student at Toronto Metropolitan University, co-founder of Ulfa, and full-stack / AI software engineer." />
+  <meta property="og:title" content="Cheliyan Sabesan — Software Engineer" />
+  <meta property="og:description" content="Computer Engineering @ TMU · Co-founder of Ulfa · Full-stack & AI engineering." />
+  <meta property="og:url" content="https://csabesan.com" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23111'/><text x='50' y='66' font-size='52' text-anchor='middle' fill='white' font-family='system-ui' font-weight='700'>CS</text></svg>" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <script>
+    (function () {
+      var t = localStorage.getItem('theme');
+      if (t) document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
 </head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">cs<span>.</span></a>
+      <nav>
+        <a href="#about">About</a>
+        <a href="#experience">Experience</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+        <button id="theme-toggle" aria-label="Toggle dark mode">
+          <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18"><path fill="currentColor" d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg>
+          <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18"><circle cx="12" cy="12" r="4.5" fill="currentColor"/><g stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v2M12 20v2M2 12h2M20 12h2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></g></svg>
+        </button>
+      </nav>
+    </div>
+  </header>
 
+  <main id="top">
+    <!-- HERO -->
+    <section class="hero container">
+      <p class="eyebrow mono">Hi, my name is</p>
+      <h1>Cheliyan Sabesan.</h1>
+      <h2 class="muted">I build real-time, AI-powered software that people actually use.</h2>
+      <p class="lead">
+        Computer Engineering student at <strong>Toronto Metropolitan University</strong>,
+        co-founder of <strong>Ulfa</strong>, and currently a developmental student at
+        <strong>Ontario Power Generation</strong>.
+      </p>
+      <div class="cta">
+        <a href="#projects" class="btn btn-primary">See my work</a>
+        <a href="resume.pdf" class="btn" target="_blank" rel="noopener">Resume</a>
+      </div>
+      <ul class="socials">
+        <li><a href="https://github.com/csabesan" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.linkedin.com/in/cheliyan-sabesan/" target="_blank" rel="noopener">LinkedIn</a></li>
+        <li><a href="mailto:cheliyan.sabesan@torontomu.ca">Email</a></li>
+      </ul>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="container section reveal">
+      <h3 class="section-title"><span class="mono">01.</span> About</h3>
+      <div class="about-grid">
+        <div>
+          <p>
+            I'm a Computer Engineering student at Toronto Metropolitan University (graduating May 2027)
+            who likes building things end to end, from scraping pipelines and real-time backends
+            to the interfaces people click on.
+          </p>
+          <p>
+            I've built conversational voice AI with sub-2s latency, shipped a production ticketing platform
+            with Stripe payments, and co-founded <span class="accent">Ulfa</span>, an accessible sports platform
+            that won 1st place at Innovator's Den 2026. Right now I'm at Ontario Power Generation building data
+            dashboards and automation for a 150+ person maintenance department.
+          </p>
+        </div>
+        <div>
+          <p class="label">Technologies I work with</p>
+          <ul class="skills">
+            <li>TypeScript</li><li>Python</li><li>React</li><li>Next.js</li>
+            <li>Node.js</li><li>PostgreSQL</li><li>Redis</li><li>MongoDB</li>
+            <li>Docker</li><li>GCP</li><li>WebSockets</li><li>RAG / LLMs</li>
+            <li>Java</li><li>C</li><li>Power BI</li><li>Power Automate</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE -->
+    <section id="experience" class="container section reveal">
+      <h3 class="section-title"><span class="mono">02.</span> Experience</h3>
+      <ol class="timeline">
+        <li>
+          <div class="when mono">Nov 2026 — Present</div>
+          <div>
+            <h4>Co-Founder &amp; Software Engineer · <span class="accent">Ulfa</span></h4>
+            <p>Co-founded an accessible sports platform that helps people with disabilities find adaptive sports programs and venues. Won <strong>1st place and a $1,000 prize at Innovator's Den 2026</strong>. Built the app plus a Python scraping pipeline that compiled 360+ programs into a searchable map with accessibility filters.</p>
+            <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Leaflet</li><li>Python</li></ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono">May 2026 — Present</div>
+          <div>
+            <h4>Developmental Student, Control Maintenance · <span class="accent">Ontario Power Generation</span></h4>
+            <p>Built SQL-backed Power BI dashboards tracking outage readiness for the D2721 and D2701 outages, plus crew scheduling and qualifications for a 150+ person department. Trained a document-processing model to extract fields from workplans into an automated Power Automate pipeline, and served as the Combustible Material Safety point of contact.</p>
+            <ul class="tags"><li>SQL</li><li>Power BI</li><li>Power Automate</li><li>Microsoft Forms</li></ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono">May — Aug 2025</div>
+          <div>
+            <h4>Software Engineer Intern · <span class="accent">Kaidu</span></h4>
+            <p>Developed a real-time conversational AI for live clinic calls with <strong>sub-2s latency</strong>, automating bookings, cancellations and rescheduling. Built a custom RAG pipeline to ground responses in internal policies, and voice infrastructure with bidirectional WebSocket audio streaming and multi-agent tool calling on GCP.</p>
+            <ul class="tags"><li>LLMs</li><li>RAG</li><li>WebSockets</li><li>GCP</li><li>Docker</li></ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono">Jun — Jul 2025</div>
+          <div>
+            <h4>Full Stack Developer (Contract) · <span class="accent">Playmi Inc.</span></h4>
+            <p>Developed <a class="inline" href="https://ticketmi.ca" target="_blank" rel="noopener">ticketmi.ca</a>, a production event ticketing platform serving 50+ users, with Stripe payments, digital ticket delivery, QR-based check-in and role-based access control.</p>
+            <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Stripe</li></ul>
+          </div>
+        </li>
+        <li>
+          <div class="when mono">Expected May 2027</div>
+          <div>
+            <h4>B.Eng. Computer Engineering · <span class="accent">Toronto Metropolitan University</span></h4>
+            <p>Toronto, ON.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects" class="container section reveal">
+      <h3 class="section-title"><span class="mono">03.</span> Projects</h3>
+      <div class="projects">
+        <article class="card">
+          <div class="card-top">
+            <svg viewBox="0 0 24 24" width="28" height="28" class="folder"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4l2 2h9A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>
+            <div class="card-links">
+              <span class="badge mono">🏆 1st place</span>
+            </div>
+          </div>
+          <h4>Ulfa</h4>
+          <p>An accessible sports platform that maps 360+ adaptive sports programs with accessibility filters, so people with disabilities can find somewhere to play. Winner of Innovator's Den 2026.</p>
+          <ul class="tags"><li>Next.js</li><li>TypeScript</li><li>Leaflet</li><li>Python</li></ul>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <svg viewBox="0 0 24 24" width="28" height="28" class="folder"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4l2 2h9A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>
+            <div class="card-links">
+              <a href="https://github.com/csabesan/modern-messaging-platform" target="_blank" rel="noopener">Code</a>
+            </div>
+          </div>
+          <h4>Real-Time Messaging System</h4>
+          <p>A full-stack messaging app with channels, DMs, file uploads and typing indicators. Socket.IO for real-time delivery and Redis Pub/Sub for scaling, secured with JWT, bcrypt and rate limiting, and containerized behind Nginx.</p>
+          <ul class="tags"><li>React</li><li>TypeScript</li><li>Socket.IO</li><li>Redis</li><li>PostgreSQL</li><li>Docker</li></ul>
+        </article>
+        <article class="card">
+          <div class="card-top">
+            <svg viewBox="0 0 24 24" width="28" height="28" class="folder"><path fill="none" stroke="currentColor" stroke-width="1.6" d="M3 6.5A1.5 1.5 0 0 1 4.5 5h4l2 2h9A1.5 1.5 0 0 1 21 8.5v9a1.5 1.5 0 0 1-1.5 1.5h-15A1.5 1.5 0 0 1 3 17.5z"/></svg>
+            <div class="card-links">
+              <a href="https://ticketmi.ca" target="_blank" rel="noopener">Live</a>
+            </div>
+          </div>
+          <h4>ticketmi.ca</h4>
+          <p>A production event-ticketing platform built for Playmi, with Stripe checkout, digital ticket delivery, QR-code guest check-in and role-based access with Firebase Auth.</p>
+          <ul class="tags"><li>React</li><li>Node.js</li><li>Express</li><li>MongoDB</li><li>Stripe</li></ul>
+        </article>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="container section contact reveal">
+      <h3 class="section-title center"><span class="mono">04.</span> Get in touch</h3>
+      <p>I'm always open to internships, new-grad roles, collaborations, or just a chat about something you're building.</p>
+      <a href="mailto:cheliyan.sabesan@torontomu.ca" class="btn btn-primary">Say hello</a>
+    </section>
+  </main>
+
+  <footer class="container footer">
+    <p class="mono">© <span id="year"></span> Cheliyan Sabesan · csabesan.com</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>
